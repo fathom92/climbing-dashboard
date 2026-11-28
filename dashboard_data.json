@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T13:16:00.178Z",
+  "lastUpdated": "2026-11-28T21:03:55.413Z",
   "currentYear": 2026,
   "daysSinceLastClimb": 6,
   "mood": "Satiated 😊🧗‍♂️",
@@ -10,19 +10,19 @@
       "dateLabel": "Sun, 29 Nov",
       "maxT": 22,
       "minT": 10,
-      "humidity": 98,
-      "gust": 63,
-      "rain": "0.2",
+      "humidity": 99,
+      "gust": 61,
+      "rain": "0.3",
       "frictionText": "Greasy Slopers 🥵 (Poor Friction)"
     },
     {
       "dateLabel": "Sat, 5 Dec",
       "maxT": 30,
-      "minT": 16,
-      "humidity": 100,
-      "gust": 57,
-      "rain": "1.8",
-      "frictionText": "She wet - find a cave 🌧️ (Wet Rock)"
+      "minT": 15,
+      "humidity": 91,
+      "gust": 58,
+      "rain": "0.0",
+      "frictionText": "Seek Shade ☀️ (Too Hot)"
     }
   ],
   "metrics": {

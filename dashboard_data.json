@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-01T21:33:58.246Z",
+  "lastUpdated": "2026-12-02T17:36:24.293Z",
   "currentYear": 2026,
-  "daysSinceLastClimb": 9,
+  "daysSinceLastClimb": 10,
   "mood": "Itching to get back on the wall 🦎🧗",
   "targetGrade": 24,
   "breakthroughGrade": 23,
@@ -9,18 +9,18 @@
     {
       "dateLabel": "Sat, 5 Dec",
       "maxT": 29,
-      "minT": 13,
-      "humidity": 99,
-      "gust": 53,
+      "minT": 14,
+      "humidity": 94,
+      "gust": 48,
       "rain": "0.0",
       "frictionText": "Greasy Slopers 🥵 (Poor Friction)"
     },
     {
       "dateLabel": "Sun, 6 Dec",
       "maxT": 30,
-      "minT": 13,
-      "humidity": 97,
-      "gust": 40,
+      "minT": 15,
+      "humidity": 98,
+      "gust": 45,
       "rain": "0.0",
       "frictionText": "Seek Shade ☀️ (Too Hot)"
     }

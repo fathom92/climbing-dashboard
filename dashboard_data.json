@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T10:20:44.634Z",
+  "lastUpdated": "2026-12-04T19:15:46.956Z",
   "currentYear": 2026,
   "daysSinceLastClimb": 12,
   "mood": "Itching to get back on the wall 🦎🧗",
@@ -8,19 +8,19 @@
   "weekendWeather": [
     {
       "dateLabel": "Sat, 5 Dec",
-      "maxT": 30,
-      "minT": 13,
+      "maxT": 29,
+      "minT": 12,
       "humidity": 99,
-      "gust": 51,
+      "gust": 44,
       "rain": "0.0",
       "frictionText": "Greasy Slopers 🥵 (Poor Friction)"
     },
     {
       "dateLabel": "Sun, 6 Dec",
       "maxT": 31,
-      "minT": 11,
+      "minT": 12,
       "humidity": 100,
-      "gust": 42,
+      "gust": 43,
       "rain": "0.0",
       "frictionText": "Seek Shade ☀️ (Too Hot)"
     }

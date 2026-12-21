@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T02:20:48.747Z",
+  "lastUpdated": "2026-12-21T09:15:24.050Z",
   "currentYear": 2026,
   "daysSinceLastClimb": 29,
   "mood": "Itching to get back on the wall 🦎🧗",
@@ -8,19 +8,19 @@
   "weekendWeather": [
     {
       "dateLabel": "Sat, 26 Dec",
-      "maxT": 19,
-      "minT": 7,
-      "humidity": 90,
-      "gust": 35,
-      "rain": "0.3",
-      "frictionText": "Okay Send Connies 🌤️ (Passable)"
+      "maxT": 16,
+      "minT": 8,
+      "humidity": 91,
+      "gust": 59,
+      "rain": "3.6",
+      "frictionText": "She wet - find a cave 🌧️ (Wet Rock)"
     },
     {
       "dateLabel": "Sun, 27 Dec",
       "maxT": 26,
-      "minT": 8,
-      "humidity": 95,
-      "gust": 42,
+      "minT": 9,
+      "humidity": 76,
+      "gust": 52,
       "rain": "0.0",
       "frictionText": "Greasy Slopers 🥵 (Poor Friction)"
     }

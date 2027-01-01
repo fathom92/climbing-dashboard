@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T02:54:02.269Z",
+  "lastUpdated": "2027-01-01T11:27:51.608Z",
   "currentYear": 2027,
   "daysSinceLastClimb": 40,
   "mood": "Must be dead 💀⚰️",
@@ -11,13 +11,13 @@
       "maxT": 23,
       "minT": 9,
       "humidity": 100,
-      "gust": 45,
-      "rain": "0.0",
+      "gust": 49,
+      "rain": "0.1",
       "frictionText": "Greasy Slopers 🥵 (Poor Friction)"
     },
     {
       "dateLabel": "Sun, 3 Jan",
-      "maxT": 28,
+      "maxT": 27,
       "minT": 10,
       "humidity": 97,
       "gust": 44,

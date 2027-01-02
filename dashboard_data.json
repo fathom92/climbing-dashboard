@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T07:53:27.116Z",
+  "lastUpdated": "2027-01-02T15:31:14.065Z",
   "currentYear": 2027,
   "daysSinceLastClimb": 41,
   "mood": "Must be dead 💀⚰️",
@@ -7,22 +7,22 @@
   "breakthroughGrade": 23,
   "weekendWeather": [
     {
-      "dateLabel": "Sat, 2 Jan",
-      "maxT": 24,
-      "minT": 10,
-      "humidity": 100,
-      "gust": 47,
-      "rain": "0.4",
-      "frictionText": "Greasy Slopers 🥵 (Poor Friction)"
-    },
-    {
       "dateLabel": "Sun, 3 Jan",
       "maxT": 28,
       "minT": 10,
       "humidity": 96,
-      "gust": 44,
+      "gust": 43,
       "rain": "0.0",
       "frictionText": "Greasy Slopers 🥵 (Poor Friction)"
+    },
+    {
+      "dateLabel": "Sat, 9 Jan",
+      "maxT": 36,
+      "minT": 19,
+      "humidity": 63,
+      "gust": 50,
+      "rain": "0.0",
+      "frictionText": "Seek Shade ☀️ (Too Hot)"
     }
   ],
   "metrics": {
